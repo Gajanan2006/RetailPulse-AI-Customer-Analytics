@@ -11,6 +11,3 @@ __pycache__/
 # VS Code
 .vscode/
 
-# Dataset
-data/*.csv
-data/*.xlsx
