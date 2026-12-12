@@ -94,3 +94,27 @@ Dahiwal Gajanan
 Data Science & Analytics Internship Project
 
 Zidio Development
+## Team Roles and Responsibilities
+
+## Team Roles and Responsibilities
+
+**Member 1 – Data Engineer**
+- Retail dataset collection
+- Data cleaning and preprocessing
+- Data validation
+
+**Member 2 – Data Analyst**
+- Exploratory Data Analysis (EDA)
+- Statistical analysis
+- Data visualization and business insights
+
+**Member 3 – Machine Learning Engineer**
+- Customer segmentation using K-Means
+- Customer churn prediction
+- Store-wise and product-wise demand forecasting
+
+**Member 4 – MLOps and Deployment Engineer**
+- MLflow experiment tracking
+- Model evaluation and artifact management
+- Streamlit dashboard development
+- Application deployment
