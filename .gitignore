@@ -11,5 +11,6 @@ __pycache__/
 # VS Code
 .vscode/
 
+# Video files
 demo video.mp4
 *.mp4

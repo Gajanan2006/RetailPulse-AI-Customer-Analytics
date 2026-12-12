@@ -1,4 +1,4 @@
-# 🛒 RetailPulse – AI-Powered Customer Analytics & Demand Forecasting Platform
+﻿# 🛒 RetailPulse – AI-Powered Customer Analytics & Demand Forecasting Platform
 
 ## Overview
 
@@ -6,95 +6,85 @@ RetailPulse is an end-to-end Data Science project designed to help retail busine
 
 This project analyzes retail transaction data to:
 
-* Forecast future sales demand
-* Segment customers using RFM Analysis and K-Means Clustering
-* Identify customer purchasing behavior
-* Generate business insights through interactive dashboards
+- Forecast future sales demand
+- Segment customers using RFM Analysis and K-Means Clustering
+- Identify customer purchasing behavior
+- Generate business insights through interactive dashboards
 
 ## Features
 
 ### 📊 Exploratory Data Analysis (EDA)
-
-* Data cleaning and preprocessing
-* Missing value handling
-* Sales trend analysis
-* Top-selling products identification
+- Data cleaning and preprocessing
+- Missing value handling
+- Sales trend analysis
+- Top-selling products identification
 
 ### 👥 Customer Segmentation
-
-* RFM (Recency, Frequency, Monetary) Analysis
-* K-Means Clustering
-* Customer group identification
+- RFM (Recency, Frequency, Monetary) Analysis
+- K-Means Clustering
+- Customer group identification
 
 ### 📈 Demand Forecasting
-
-* Time-series forecasting using Prophet
-* Future sales prediction
-* Forecast visualization
+- Time-series forecasting using Prophet
+- Future sales prediction
+- Forecast visualization
 
 ### 🎯 Business Dashboard
-
-* Streamlit interactive dashboard
-* KPI metrics
-* Product performance analysis
-* Sales trend monitoring
+- Streamlit interactive dashboard
+- KPI metrics
+- Product performance analysis
+- Sales trend monitoring
 
 ## Technology Stack
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Scikit-Learn
-* Prophet
-* Streamlit
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-Learn
+- Prophet
+- Streamlit
+- MLflow
+- Docker
+- GitHub Actions
 
 ## Project Structure
 
 RetailPulse/
-
-├── data/
-
-├── notebooks/
-
-│ └── 01_eda.ipynb
-
-├── dashboard/
-
-│ └── app.py
-
-├── requirements.txt
-
-├── README.md
-
-└── .gitignore
+- data/
+- notebooks/
+- src/
+- dashboard/
+  - app.py
+- tests/
+- requirements.txt
+- README.md
+- .gitignore
 
 ## Dataset
 
 Online Retail II Dataset
 
 Contains:
-
-* Customer Transactions
-* Product Information
-* Sales Data
-* Invoice History
+- Customer Transactions
+- Product Information
+- Sales Data
+- Invoice History
 
 ## Results
 
-* Successfully cleaned and processed retail data
-* Performed customer segmentation using K-Means
-* Generated future sales forecasts using Prophet
-* Developed interactive Streamlit dashboard
+- Retail data cleaning and preprocessing
+- Customer segmentation using K-Means
+- Sales demand forecasting
+- Interactive Streamlit dashboard
 
 ## Author
 
-Dahiwal Gajanan 
+Dahiwal Gajanan
 
 Data Science & Analytics Internship Project
 
 Zidio Development
-## Team Roles and Responsibilities
 
 ## Team Roles and Responsibilities
 
