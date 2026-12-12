@@ -9,3 +9,4 @@ ipykernel
 seaborn
 mlflow==3.18.1
 scipy
+pytest

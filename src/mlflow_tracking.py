@@ -1,13 +1,18 @@
 import mlflow
 
-mlflow.set_experiment("RetailPulse_Forecasting")
 
-with mlflow.start_run():
+def start_experiment(experiment_name):
+    mlflow.set_experiment(experiment_name)
 
-    mlflow.log_param("model", "Random Forest")
-    mlflow.log_param("n_estimators", 100)
 
-    mlflow.log_metric("MAE", 12.5)
-    mlflow.log_metric("RMSE", 18.2)
+def log_model_results(model_name, parameters, metrics):
 
-    print("MLflow experiment recorded successfully!")
+    with mlflow.start_run(run_name=model_name):
+
+        mlflow.log_params(parameters)
+        mlflow.log_metrics(metrics)
+
+        print("Experiment:", model_name)
+        print("Parameters:", parameters)
+        print("Metrics:", metrics)
+        print("MLflow tracking completed!")
